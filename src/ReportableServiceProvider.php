@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\Reportable;
+namespace Reportable\Laravel;
 
 use Illuminate\Support\ServiceProvider;
 

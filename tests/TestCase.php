@@ -1,9 +1,9 @@
 <?php
 
-namespace Vendor\Reportable\Tests;
+namespace Reportable\Laravel\Tests;
 
 use Orchestra\Testbench\TestCase as Orchestra;
-use Vendor\Reportable\ReportableServiceProvider;
+use Reportable\Laravel\ReportableServiceProvider;
 
 class TestCase extends Orchestra
 {
