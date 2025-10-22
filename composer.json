@@ -20,18 +20,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Reportable\\Laravel\\": "src/"
+            "Reportable\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Reportable\\Laravel\\Tests\\": "tests/"
+            "Reportable\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Reportable\\Laravel\\ReportableServiceProvider"
+                "Reportable\\ReportableServiceProvider"
             ]
         }
     },
